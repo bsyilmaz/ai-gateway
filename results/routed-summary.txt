@@ -1,0 +1,3 @@
+== routed
+sentiment model=anthropic/claude-haiku-5-5       median 0.66s p90 0.83s  cost $0.000066 ($0.0000066/req)  quality 10/10
+bug       model=anthropic/claude-opus-5-5        median 6.11s p90 7.20s  cost $0.135688 ($0.0135688/req)  quality 10/10

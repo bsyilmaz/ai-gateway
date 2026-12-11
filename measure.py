@@ -87,7 +87,7 @@ def summarize(rows: list[dict], policy: str) -> None:
 
 
 def fallback_demo() -> None:
-    gw.ROUTES["hard"] = "gemini/this-model-does-not-exist"
+    gw.ROUTES["hard"] = "anthropic/claude-this-model-does-not-exist"
     r = gw.route("hard", "Explain the bug: def f(x): return x / 0")
     print("answered by", r.model, "| fell back:", r.fell_back, "| primary error:", r.errors[0])
 

@@ -1,0 +1,2 @@
+[hard] model=anthropic/claude-sonnet-5-5 (fallback) latency=6.95s cost=$0.006120
+answered by anthropic/claude-sonnet-5-5 | fell back: True | primary error: anthropic/claude-this-model-does-not-exist: NotFoundError: litellm.NotFoundError: AnthropicException - {"type":"error","error":{"type":"not_found_error","message":"model: claude-this-model-does-not-exist"},"request_id":"req_011ChuYpT45rzzAnPxYikw61"}

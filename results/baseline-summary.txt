@@ -1,0 +1,3 @@
+== baseline
+sentiment model=anthropic/claude-opus-5-5        median 0.68s p90 1.68s  cost $0.005728 ($0.0005728/req)  quality 10/10
+bug       model=anthropic/claude-opus-5-5        median 5.74s p90 6.64s  cost $0.125088 ($0.0125088/req)  quality 10/10

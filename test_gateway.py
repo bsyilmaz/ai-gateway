@@ -16,14 +16,14 @@ def calls(monkeypatch):
     """Record which models were called; models listed in `failing` raise."""
     seen = {"models": [], "failing": set()}
 
-    def fake_complete(model, prompt):
+    def fake_complete(model, prompt, max_tokens=1024):
         seen["models"].append(model)
         if model in seen["failing"]:
             raise TimeoutError(f"{model} timed out")
         return FakeResp(f"answer from {model}")
 
     monkeypatch.setattr(gw, "_complete", fake_complete)
-    monkeypatch.setattr(gw, "_cost", lambda resp: 0.0)
+    monkeypatch.setattr(gw, "_cost", lambda resp, model="": 0.0)
     return seen
 
 

@@ -1,0 +1,3 @@
+== routed (hard = Sonnet 5.5)
+sentiment model=anthropic/claude-haiku-5-5       median 0.58s p90 0.73s  cost $0.000066 ($0.0000066/req)  quality 10/10
+bug       model=anthropic/claude-sonnet-5-5      median 4.20s p90 5.23s  cost $0.052864 ($0.0052864/req)  quality 10/10
