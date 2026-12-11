@@ -41,7 +41,7 @@ request was answered by the fallback in 6.95 s, with `fell back: True` recorded.
 
 ## 2. Results (20 runs per configuration)
 
-Latency is wall-clock through the gateway from Istanbul. Cost is computed from the returned token
+Latency is wall-clock time through the gateway, measured from my machine. Cost is computed from the returned token
 usage at Anthropic list prices. LiteLLM's own price table did not know these new model ids, so the
 gateway carries a small `PRICES` table. Output tokens include the model's adaptive thinking.
 
